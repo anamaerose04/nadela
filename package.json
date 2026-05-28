@@ -1,0 +1,21 @@
+{
+  "name": "freelancer-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website for a freelancer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "freelancer",
+    "nodejs",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
